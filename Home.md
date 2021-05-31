@@ -1,13 +1,13 @@
 #오픈소스 프로젝트
 ##테트리스
-가장 기본구성만 있는 테트리스 오픈소스를 이용하여 수정,기능추가를 함
+###가장 기본구성만 있는 테트리스 오픈소스를 이용하여 수정,기능추가를 함
 #테트리스 구성 용어 목록
-*arenaSweep()//가득 찬 블럭 제거
-*collide()//테트리스 조각 멈춤
-*createMatrix()맵의 제한 구역 설정
-*createPiece()//블록모양 생성
-*drawMatrix()matrix의 모양을 만듬
-*draw()//조각 그림 입힘
+####*arenaSweep()//가득 찬 블럭 제거
+####*collide()//테트리스 조각 멈춤
+####*createMatrix()맵의 제한 구역 설정
+####*createPiece()//블록모양 생성
+####*drawMatrix()matrix의 모양을 만듬
+####*draw()//조각 그림 입힘
 *update()//시간을 쪼개고,초가 지나면 조각 내림
 *merge()//player값을 arena에 전달
 *rotate()//테트리스 회전
